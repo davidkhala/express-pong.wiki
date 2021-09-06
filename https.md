@@ -12,4 +12,4 @@ sudo apt install -y socat
    acme.sh --issue --dns dns_gd -d davidkhala.com -d www.davidkhala.com
 
    ```
-1. 
+1. The result will output towards under folder `~/.acme.sh/davidkhala.com/`
